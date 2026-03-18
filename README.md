@@ -2,7 +2,7 @@
 
 A Cardano Plutus V3 smart contract that incentivizes DRep governance participation by allowing anyone to lock ADA as a reward for a specific voter casting their vote on a given governance action.
 
-Written in [Pebble](https://github.com/aspect-build/pebble) and compiled to UPLC (flat format). Off-chain transaction building uses [plu-ts](https://github.com/aspect-build/plu-ts) (`@harmoniclabs/buildooor`).
+Written in [Pebble](https://github.com/HarmonicLabs/pebble) and compiled to UPLC (flat format). Off-chain transaction building uses [buildooor](https://github.com/HarmonicLabs/reward-gov-votes/) (`@harmoniclabs/buildooor`).
 
 
 ## Build
