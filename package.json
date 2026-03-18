@@ -1,0 +1,17 @@
+{
+  "name": "reward-votes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "pebble compile --config ./pebble.config.json",
+    "build": "npm run compile"
+  },
+  "dependencies": {
+    "@harmoniclabs/blockfrost-pluts": "^0.5.0",
+    "@harmoniclabs/buildooor": "^0.2.5",
+    "@harmoniclabs/cbor": "^2.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  }
+}

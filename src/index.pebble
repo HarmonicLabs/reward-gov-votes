@@ -1,0 +1,26 @@
+
+contract RewardVotes {
+
+    param govActionId: TxOutRef;
+    param expiry: int;
+    param ownerPkh: PubKeyHash;
+
+    spend rewardVote() {
+        const {
+            tx,
+            optionalDatum: Some{ value: expectedVoter as Voter }
+        } = context;
+
+        assert tx.votes.lookup( expectedVoter )!.lookup( this.govActionId )
+        else "missing vote";
+    }
+
+    spend recoverExpired() {
+        const { tx } = context;
+
+        assert tx.validityInterval.from.boundary.finite() > this.expiry else "not expired yet";
+        assert tx.outputs.length() === 1 else "wrong output len";
+        assert tx.outputs[0].address.payment.hash() === this.ownerPkh else "not owner";
+    }
+
+}
