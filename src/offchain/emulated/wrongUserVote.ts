@@ -1,16 +1,16 @@
 import { DataConstr, defaultPreprodGenesisInfos, defaultProtocolParameters, TxBuilder, UTxO, Value, Vote, Voter, VoterKind, VotingProcedure } from "@harmoniclabs/buildooor";
 import { readUser } from "../readUser";
 import { StupidEmulator } from "../StupidEmulator";
-import { getAppliedValidator } from "../getAppliedValidator";
 import { GOV_ACTION_ID } from "../constants";
+import { getDefaultAppliedValidator } from "../getAppliedValidator";
 
 void async function main()
 {
-    const network: "testnet" | "mainnet" = "testnet" as any;
+    const network: "testnet" | "mainnet" = "mainnet" as any;
     const user = await readUser( network );
     const wrongUser = await readUser( network, "./secrets/junk" );
     const emulator = new StupidEmulator();
-    const applied = await getAppliedValidator();
+    const applied = await getDefaultAppliedValidator();
 
     const userVoter = new Voter({
         kind: VoterKind.DRepKeyHash,

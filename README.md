@@ -57,7 +57,7 @@ src/
   index.pebble                      # On-chain contract (Pebble)
   offchain/
     constants.ts                     # Governance action ID
-    getAppliedValidator.ts           # Applies contract parameters to the compiled UPLC
+    getDefaultAppliedValidator .ts           # Applies contract parameters to the compiled UPLC
     readUser.ts                      # Reads wallet keys from secrets/
     Asset.ts                         # Native asset utility class
     StupidEmulator.ts                # In-memory UTxO emulator for local testing

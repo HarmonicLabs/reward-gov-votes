@@ -7,9 +7,11 @@
     "build": "npm run compile"
   },
   "dependencies": {
-    "@harmoniclabs/blockfrost-pluts": "^0.5.0",
-    "@harmoniclabs/buildooor": "^0.2.5",
-    "@harmoniclabs/cbor": "^2.0.1"
+    "@harmoniclabs/blockfrost-pluts": "^0.5.1",
+    "@harmoniclabs/buildooor": "^0.2.6",
+    "@harmoniclabs/cbor": "^2.0.1",
+    "@harmoniclabs/uint8array-utils": "^1.0.4",
+    "dotenv": "^17.4.2"
   },
   "devDependencies": {
     "@types/node": "^25.5.0"
